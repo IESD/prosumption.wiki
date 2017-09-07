@@ -1,5 +1,6 @@
 First some background
 
+* [[What is prosumption?|prosumption]]
 * [[What's a prosumer (at least for the purposes of this repository)?|the-prosumer]]
 * [[Where is the concept of prosumer useful (i.e. where might prosumption be used)?]]
 * [[What's the purpose of enabling a generic prosumer API]]
