@@ -1,4 +1,4 @@
-# Prosumption
+# What is prosumption?
 
 The name of this repository is a reflection of the now common usage of the portmanteau, **[[prosumer|prosumer]]**. The term *prosumer* is used to represent an entity which both *consumes* and also *produces* electricity. If we have *prosumers* then they must *prosume* and so *prosumption* describes the communal act of many *prosumers* which is ultimately what we are trying to model.
 
