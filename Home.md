@@ -7,7 +7,7 @@ The aim is to develop an API that is abstract enough to apply across a wide vari
 First some background
 
 * [[What is prosumption?|prosumption]]
-* [[What's a prosumer (at least for the purposes of this repository)?|the-prosumer]]
+* [[What's a prosumer (at least for the purposes of this repository)?|prosumer]]
 * [[Where is the concept of prosumer useful (i.e. where might prosumption be used)?]]
 * [[What's the purpose of enabling a generic prosumer API]]
 
