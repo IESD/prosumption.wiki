@@ -1,13 +1,9 @@
-First some background
+# Prosumption
 
-* [[What is prosumption?|prosumption]]
-* [[What's a prosumer (at least for the purposes of this repository)?|the-prosumer]]
-* [[Where is the concept of prosumer useful (i.e. where might prosumption be used)?]]
-* [[What's the purpose of enabling a generic prosumer API]]
+The name of this repository is a reflection of the now common usage of the portmanteau, **[[prosumer|the-prosumer]]**. The term *prosumer* is used to represent an entity which both *consumes* and also *produces* electricity. If we have *prosumers* then they must *prosume* and so *prosumption* describes the communal act of many *prosumers* which is ultimately what we are trying to model.
 
-This is where we'll collect thoughts as we develop an API and toolbox to kick off, we might try the following topics
+In this sense *prosumption* refers to the way in which we manage energy within a complex system. Specifically thinking about electricity, we have a distributed and heterogeneous network of installations which convert various forms of energy, harvested from the environment, into electricity. We also have a distributed network of sinks where electricity is either used directly (as in various forms of information technology) or is converted into useful forms of energy which in turn are locally used or stored. 
 
+A critical aspect of looking at prosumption at this scale is that it is complex and adaptive. Prosumers come into and drop out of the system all the time. Prosumption infrastructure continually adapts to align with the prevailing socio-technological landscape.
 
-* [[How to prosumers nest / group?]]
-* [[How do we deal with the "actual kit"]]
-* [[How do we represent prosumption profiles over time?]]
+We are interested in exploring how to introduce control and optimisation into this complex system to improve the overall efficiency and reduce the carbon intensity of prosumption in electricity grids.
