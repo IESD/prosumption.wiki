@@ -1,4 +1,4 @@
-Welcome to the prosumption wiki!
+# Welcome to the prosumption wiki!
 
 Here we'll collate our ideas on the purpose of this repository and questions we need to answer / ideas we have to specify the problem that we intend to solve.
 
