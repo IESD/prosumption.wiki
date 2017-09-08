@@ -14,5 +14,5 @@ First some background
 This is where we'll collect thoughts as we develop an API and toolbox to kick off, we might try the following topics
 
 * [[How to prosumers nest / group?]]
-* [[How do we deal with the "actual kit"]]
+* [[How do we deal with the "actual kit"|prosumer-hardware]]
 * [[How do we represent prosumption profiles over time?]]
