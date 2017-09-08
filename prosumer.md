@@ -13,9 +13,7 @@ Predicting the future implies we need to be able to get information from prosume
 
 Specifying what information is contained in this communication is a critical task. It should be as generic as possible so the task of specifically understanding individual hardware is kept as an implementation detail. The information passed around should as far as possible only pertain to predicting and influencing how equipment operates as a source/sink of electrical energy.
 
-* [[Do prosumers talk to other things?]]
-
-* [[Do prosumers talk to each other, do they make any HTTP requests? Who talks to who?]]
+* [[Do prosumers communicate?|prosumer-communication]]
 
 * [[How do prosumers operate?]]
 
